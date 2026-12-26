@@ -1,0 +1,8 @@
+{
+  "appId": "com.luckstone.billsnap",
+  "appName": "BillSnap",
+  "webDir": "dist",
+  "ios": {
+    "contentInset": "never"
+  }
+}
